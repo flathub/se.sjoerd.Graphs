@@ -25,7 +25,7 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.gnome.org/World/Graphs.git",
-                    "commit": "c665036469fc1080473a12ce1d9cffeac9b72498"
+                    "commit": "82b534ab9544f79e4df85da8a4eb4ab7bc489d16"
                 }
             ]
         }
